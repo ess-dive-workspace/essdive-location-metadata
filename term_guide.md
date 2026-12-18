@@ -67,7 +67,7 @@ A single asterisk (*) below marks terms that are required. Two asterisks (**) ma
 |term|`location_shape`|
 |:----------------------------------------------------|:----------------------------------------------------|
 |requirement|required|
-|format|[Controlled vocabulary](https://github.com/ess-dive-workspace/essdive-location-metadata/blob/release-v2.0.0/controlled_vocabulary.md#location_shape)|
+|format|[Controlled vocabulary](https://github.com/ess-dive-workspace/essdive-location-metadata/blob/main/controlled_vocabulary.md#location_shape)|
 |unit|N/A|
 |definition|Location geometry (i.e., shape) type that best represents the observation being made.|
 |example|curve|
@@ -97,7 +97,7 @@ A single asterisk (*) below marks terms that are required. Two asterisks (**) ma
 |term|`location_confidence`|
 |:----------------------------------------------------|:----------------------------------------------------|
 |requirement|required|
-|format|[Controlled vocabulary](https://github.com/ess-dive-workspace/essdive-location-metadata/blob/release-v2.0.0/controlled_vocabulary.md#location_confidence)|
+|format|[Controlled vocabulary](https://github.com/ess-dive-workspace/essdive-location-metadata/blob/main/controlled_vocabulary.md#location_confidence)|
 |unit|N/A|
 |definition|The confidence for the location coordinate information provided within the `latitude`, `longitude`, `alt_coordinate_x`, and `alt_coordinate_y` terms.|
 |example|high|
@@ -127,7 +127,7 @@ A single asterisk (*) below marks terms that are required. Two asterisks (**) ma
 |term|`alt_coordinate_reference_system`|
 |:----------------------------------------------------|:----------------------------------------------------|
 |requirement|required conditionally; required if `alt_coordinate_x` and `alt_coordinate_y` are provided|
-|format|[Controlled vocabulary](https://github.com/ess-dive-workspace/essdive-location-metadata/blob/release-v2.0.0/controlled_vocabulary.md#alt_coordinate_reference_system); WKT format for custom CRS|
+|format|[Controlled vocabulary](https://github.com/ess-dive-workspace/essdive-location-metadata/blob/main/controlled_vocabulary.md#alt_coordinate_reference_system); WKT format for custom CRS|
 |unit|N/A|
 |definition|Coordinate reference system (CRS) used for `alt_coordinate_x` and `alt_coordinate_y`, and if provided, `location_coordinates`. |
 |example|https://epsg.io/26910|
@@ -137,7 +137,7 @@ A single asterisk (*) below marks terms that are required. Two asterisks (**) ma
 |term|`alt_coordinate_unit`|
 |:----------------------------------------------------|:----------------------------------------------------|
 |requirement|required conditionally; required if `alt_coordinate_x` and `alt_coordinate_y` are provided|
-|format|[Controlled vocabulary](https://github.com/ess-dive-workspace/essdive-location-metadata/blob/release-v2.0.0/controlled_vocabulary.md#alt_coordinate_unit)|
+|format|[Controlled vocabulary](https://github.com/ess-dive-workspace/essdive-location-metadata/blob/main/controlled_vocabulary.md#alt_coordinate_unit)|
 |unit|N/A|
 |definition|Coordinate unit for `alt_coordinate_x` and `alt_coordinate_y` terms, and if provided, `location_coordinates`.|
 |example|meter|
@@ -177,7 +177,7 @@ A single asterisk (*) below marks terms that are required. Two asterisks (**) ma
 |term|`elevation_datum`|
 |:----------------------------------------------------|:----------------------------------------------------|
 |requirement|required conditionally; required if `elevation` is provided|
-|format|[Controlled vocabulary](https://github.com/ess-dive-workspace/essdive-location-metadata/blob/release-v2.0.0/controlled_vocabulary.md#elevation_datum) |
+|format|[Controlled vocabulary](https://github.com/ess-dive-workspace/essdive-location-metadata/blob/main/controlled_vocabulary.md#elevation_datum) |
 |unit|N/A|
 |definition|The datum of the elevation term. |
 |example|NAVD88|
@@ -217,7 +217,7 @@ A single asterisk (*) below marks terms that are required. Two asterisks (**) ma
 |term|`vertical_position_reference`|
 |:----------------------------------------------------|:----------------------------------------------------|
 |requirement|optional|
-|format|[Controlled vocabulary](https://github.com/ess-dive-workspace/essdive-location-metadata/blob/release-v2.0.0/controlled_vocabulary.md#vertical_position_reference)|
+|format|[Controlled vocabulary](https://github.com/ess-dive-workspace/essdive-location-metadata/blob/main/controlled_vocabulary.md#vertical_position_reference)|
 |unit|N/A|
 |definition|Reference for the `vertical_position`, `vertical_position_top`, and `vertical_position_bottom` terms. If the position is not in reference to the ground surface, a `vertical_position_reference` must be specified.|
 |example|water_surface|
